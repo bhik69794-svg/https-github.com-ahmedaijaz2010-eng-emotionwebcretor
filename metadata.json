@@ -1,0 +1,7 @@
+{
+  "name": "Emotion-Web Creator",
+  "description": "An AI-powered application that detects your emotion via camera and generates a bespoke website theme to match your mood.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
